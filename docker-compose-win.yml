@@ -92,7 +92,7 @@ services:
       - ./certs:/certs
 
   nginx:
-    image: nginx:1.27-alpine
+    image: nginx:1.30.8-alpine
     restart: unless-stopped
     depends_on:
       litellm:
